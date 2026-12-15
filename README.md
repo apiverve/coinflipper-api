@@ -230,7 +230,8 @@ A real response from the Coin Flipper API:
     },
     "first_flip": "Tails",
     "last_flip": "Tails",
-    "is_fair": false
+    "is_fair": true,
+    "fairness_p_value": 0.3438
   }
 }
 ```
