@@ -61,6 +61,9 @@ namespace APIVerve.API.CoinFlipper
 
         [JsonProperty("is_fair")]
         public bool? IsFair { get; set; }
+
+        [JsonProperty("fairness_p_value")]
+        public double? FairnessPValue { get; set; }
     }
 
     public partial class LongestStreak
