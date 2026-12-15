@@ -35,6 +35,7 @@ declare module '@apiverve/coinflipper' {
       firstFlip:       FirstFlip | null;
       lastFlip:        FirstFlip | null;
       isFair:          boolean | null;
+      fairnessPValue:  number | null;
   }
   
   enum FirstFlip {
