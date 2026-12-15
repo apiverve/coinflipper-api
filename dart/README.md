@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_coinflipper: ^1.2.7
+  apiverve_coinflipper: ^1.2.8
 ```
 
 Then run:
@@ -75,7 +75,8 @@ void main() async {
     },
     "first_flip": "Tails",
     "last_flip": "Tails",
-    "is_fair": false
+    "is_fair": true,
+    "fairness_p_value": 0.3438
   }
 }
 ```

@@ -66,6 +66,7 @@ class CoinflipperData {
   String? firstFlip;
   String? lastFlip;
   bool? isFair;
+  num? fairnessPValue;
 
   CoinflipperData({
     this.totalFlips,
@@ -78,6 +79,7 @@ class CoinflipperData {
     this.firstFlip,
     this.lastFlip,
     this.isFair,
+    this.fairnessPValue,
   });
 
   factory CoinflipperData.fromJson(Map<String, dynamic> json) => CoinflipperData(
@@ -91,6 +93,7 @@ class CoinflipperData {
       firstFlip: json['first_flip'],
       lastFlip: json['last_flip'],
       isFair: json['is_fair'],
+      fairnessPValue: json['fairness_p_value'],
     );
 }
 
